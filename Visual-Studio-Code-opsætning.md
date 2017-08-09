@@ -1,3 +1,4 @@
+```json
 {
 		"workbench.colorTheme": "Solarized Light",
 		"javascript.validate.enable": false,
@@ -6,3 +7,4 @@
 		"prettier.singleQuote": true,
 		"prettier.jsxBracketSameLine": true
 }
+```
