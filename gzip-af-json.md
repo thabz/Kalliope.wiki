@@ -9,4 +9,4 @@ Bruger `mueller1833a0.json` som test-data.
 -rw-r--r--  1 jec  1001  104757 17 Aug 13:35 d-spaces.json
 ```
 
-hvor `compact` er uden indentering og `spaces` er med indentering. Konklusion, hvis vi overfører JSON gzippet koster det kun 5% mere at have indenteret JSON.
+hvor `compact` er uden indentering og `spaces` er med indentering. Konklusion, hvis vi overfører JSON gzippet koster det kun 8% mere at have indenteret JSON.
