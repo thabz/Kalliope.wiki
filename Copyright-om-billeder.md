@@ -1,4 +1,4 @@
-Wikipedia og National Portrait Gallery har haft en [længere disputs)(https://en.wikipedia.org/wiki/National_Portrait_Gallery_and_Wikimedia_Foundation_copyright_dispute) kørende.
+Wikipedia og National Portrait Gallery har haft en [længere disputs](https://en.wikipedia.org/wiki/National_Portrait_Gallery_and_Wikimedia_Foundation_copyright_dispute) kørende.
 
 Interessant er 
 
