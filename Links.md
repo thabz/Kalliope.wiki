@@ -1,4 +1,9 @@
+# Tekster
 - [ADL](http://adl.dk)
 - [Kongelige Bibliotek API](https://github.com/Det-Kongelige-Bibliotek/access-digital-objects/blob/master/text-corpora.md)
 - [ADL Text Sources](https://github.com/Det-Kongelige-Bibliotek/public-adl-text-sources/tree/master/texts)
 - [Archive.org eksempel](https://archive.org/details/lavieetlesoeuvre00pelluoft)
+
+# Billeder
+
+(Det Kongelige Bibliotek)[http://www.kb.dk/editions/any/2009/jul/editions/da/]
