@@ -6,3 +6,4 @@
 
 ## Billeder
 - [Det Kongelige Bibliotek](http://www.kb.dk/editions/any/2009/jul/editions/da/)
+- [Statens museum for kunst](http://www.smk.dk) er all-in på public domain.
