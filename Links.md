@@ -7,7 +7,7 @@
 ## Billeder
 - [Det Kongelige Bibliotek](http://www.kb.dk/editions/any/2009/jul/editions/da/)
 - [Statens museum for kunst](http://www.smk.dk) er all-in på public domain.
-- [Kunstindex Danmark](https://www.kulturarv.dk/kid)
+- [Kunstindex Danmark](https://www.kulturarv.dk/kid) fortæller alle detaljerne om kunstværker på danske museer.
 
 ## Sekundær litteratur
 - [Københavns Universitetsbibliotek / Nordisk](http://kub.kb.dk/nordisk)
