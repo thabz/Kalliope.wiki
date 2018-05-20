@@ -4,6 +4,11 @@
 
 `:%s/    <note>Teksten følger.*p\. \(.*\)\.<\/note>/<source pages="\1"\/>/`
 
+# Fjern `<notes>` kun indeholdende en `<source>`
+
+`:%s/<notes>.*\n.*\(<source.*\/>\)\n.*<\/notes>/\1/`
+
+
 
 ## Konverter tekst filer til xml (på Linux, ikke Mac):
 
