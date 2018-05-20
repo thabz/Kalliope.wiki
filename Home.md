@@ -2,7 +2,7 @@
 
 ## Konverter til ny `<source>` fra gammel note.
 
-`:%s/<note>Teksten følger.*p\. \([0-9]\+-[0-9]\+\).*note>/<source pages="\1"\/>/`
+`:%s/    <note>Teksten følger.*p\. \(.*\)\.<\/note>/<source pages="\1"\/>/`
 
 
 ## Konverter tekst filer til xml (på Linux, ikke Mac):
