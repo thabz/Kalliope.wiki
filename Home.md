@@ -8,6 +8,11 @@
 
 `:%s/<notes>.*\n.*\(<source.*\/>\)\n.*<\/notes>/\1/`
 
+## Konverter gamle strofenumre i romertal til nye `<num>`
+
+Håndterer også indrykning.
+
+`:%s/^\([IVX]\+\)\s*\n\(\s*\)/\2<num>\1<\/num>/`
 
 
 ## Konverter tekst filer til xml (på Linux, ikke Mac):
@@ -17,5 +22,4 @@
 `$ echo "\n  </body>\n</bio>\n" >> fdirs/*/bio.txt`
 
 `$ rename 's/.txt/.xml/' fdirs/*/bio.txt`
-
 
