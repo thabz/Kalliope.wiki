@@ -14,6 +14,7 @@ Håndterer også indrykning.
 
 `:%s/^\([IVX]\+\)\s*\n\(\s*\)/\2<num>\1<\/num>/`
 
+`:%s/^\([0-9]\+\.\?\)\s*\n\(\s*\)/\2<num>\1<\/num>/`
 
 ## Konverter tekst filer til xml (på Linux, ikke Mac):
 
@@ -22,4 +23,3 @@ Håndterer også indrykning.
 `$ echo "\n  </body>\n</bio>\n" >> fdirs/*/bio.txt`
 
 `$ rename 's/.txt/.xml/' fdirs/*/bio.txt`
-
