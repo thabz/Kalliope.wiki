@@ -12,7 +12,7 @@
 * Erik Waage (1869-1899)
 * Edvard Søderberg (1869-1906) [DsD](http://denstoredanske.dk/Kunst_og_kultur/Litteratur/Dansk_litteratur/1900-14/Edvard_Søderberg)
 * Thomas Schmidt (1847-1909)
-* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) !
+* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) [DFL](http://danskforfatterleksikon.dk/1850bib/smarinusschneider.htm) !
 * Edvard Blaumüller (1851-1911) [W](https://da.wikipedia.org/wiki/Edvard_Blaumüller)
 * Carl Hjernø (1871-1913) [W](https://da.wikipedia.org/wiki/Carl_Hjernø)
 * Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
