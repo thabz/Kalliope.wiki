@@ -33,7 +33,7 @@
 * Johs. Buchholtz (1882-1940)
 * Bodil Bech (1889-1942) [DFL](http://danskforfatterleksikon.dk/1850bib/bbodilbech.htm)
 * G. V. Blom (1853-1942)
-* Chr. Rimestad (1878-1943) [DFL)(http://danskforfatterleksikon.dk/1850bib/rchrrimestad.htm)
+* Chr. Rimestad (1878-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/rchrrimestad.htm)
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 * Hans Henriksen (1861-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/HHansHenriksen.htm)
 * Peter Alsted (1864-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/apeteralsted.htm)
