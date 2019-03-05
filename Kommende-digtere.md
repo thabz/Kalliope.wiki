@@ -12,7 +12,7 @@
 * Erik Waage (1869-1899)
 * Edvard Søderberg (1869-1906) [DsD](http://denstoredanske.dk/Kunst_og_kultur/Litteratur/Dansk_litteratur/1900-14/Edvard_Søderberg)
 * Thomas Schmidt (1847-1909)
-* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider)
+* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html)
 * Edvard Blaumüller (1851-1911)
 * Andreas Dolleris (1850-1912)
 * Carl Hjernø (1871-1913)
