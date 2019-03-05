@@ -1,13 +1,4 @@
 ## Kan tilføjes
-* Iben Nielsen (1878-1922) [DFL](http://danskforfatterleksikon.dk/1850/NIbenNielsenf1878.htm)
-* Aage Hoffmeyer (1867-1924) [DFL](http://danskforfatterleksikon.dk/1850/haagehoffmeyer.htm)
-* Einar Bang (1885-1925) [DFL](http://danskforfatterleksikon.dk/1850bib/beinarbang.htm)
-* P.C.V. Hansen (1869-1927) [DFL](http://danskforfatterleksikon.dk/1850bib/HPCVHansen.htm)
-* Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
-* Hans Kaarsberg (1854-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/khanskaarsberg.htm)
-* Inga Nalbandiàn (1879-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/ninganalbandian.htm) Har tekster.
-* Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850/SHolgerSandvad.htm)
-* Rolf Harboe (1860-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/hrolfharboe.htm)
 * Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
 * Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
 * Einar Christensen (1861-1939)
@@ -50,6 +41,14 @@
 * Edvard Blaumüller (1851-1911) [W](https://da.wikipedia.org/wiki/Edvard_Blaumüller)
 * Carl Hjernø (1871-1913) [W](https://da.wikipedia.org/wiki/Carl_Hjernø)
 * Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
+* Iben Nielsen (1878-1922) [DFL](http://danskforfatterleksikon.dk/1850/NIbenNielsenf1878.htm)
+* Aage Hoffmeyer (1867-1924) [DFL](http://danskforfatterleksikon.dk/1850/haagehoffmeyer.htm)
+* Einar Bang (1885-1925) [DFL](http://danskforfatterleksikon.dk/1850bib/beinarbang.htm)
+* P.C.V. Hansen (1869-1927) [DFL](http://danskforfatterleksikon.dk/1850bib/HPCVHansen.htm)
+* Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
+* Hans Kaarsberg (1854-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/khanskaarsberg.htm)
+* Inga Nalbandiàn (1879-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/ninganalbandian.htm) Har tekster.
+* Rolf Harboe (1860-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/hrolfharboe.htm)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
