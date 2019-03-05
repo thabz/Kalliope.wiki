@@ -1,15 +1,4 @@
-## Kan tilføjes nu
-* Henrik Harder (1642-1683) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Digter/Henrik_Harder)
-* Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
-* Th. V. Oldenburg (1805-1842) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Theodor_Oldenburg)
-* G. V. Blom (1826-1850) [DFL](http://danskforfatterleksikon.dk/1850/bgvblom.htm)
-* H. A. Timm (1800-1866) [DFL](http://danskforfatterleksikon.dk/1850bib/thatimm.htm)
-* Claudius Rosenhoff (1804-1869) [W](https://da.wikipedia.org/wiki/Claudius_Rosenhoff)
-* Knud Valløe 1833-1877) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Knud_Valløe)
-* Fr. Høedt (1820-1885) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Teater_og_film/Sceneinstruktør/Frederik_Høedt)
-* Iver Iversen (1862-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Iver_Iversen)
-* Vilh. Birkedal (1809-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Vilhelm_Birkedal)
-* Henrik Jørgen Greensteen (1833-1895) [W](https://da.wikipedia.org/wiki/Henrik_Greensteen) !
+## Kan tilføjes
 * Erik Waage (1869-1899)
 * Edvard Søderberg (1869-1906) [DsD](http://denstoredanske.dk/Kunst_og_kultur/Litteratur/Dansk_litteratur/1900-14/Edvard_Søderberg)
 * Thomas Schmidt (1847-1909)
@@ -47,6 +36,20 @@
 * Aage Hermann (1888-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/haagehermann.htm)
 * Kai Hoffmann (1874-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/hkaihoffmann.htm)
 * Hans P. Lunde (1857-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/lhansplunde.htm)
+
+## Netop tilføjet 
+
+* Henrik Harder (1642-1683) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Digter/Henrik_Harder)
+* Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
+* Th. V. Oldenburg (1805-1842) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Theodor_Oldenburg)
+* G. V. Blom (1826-1850) [DFL](http://danskforfatterleksikon.dk/1850/bgvblom.htm)
+* H. A. Timm (1800-1866) [DFL](http://danskforfatterleksikon.dk/1850bib/thatimm.htm)
+* Claudius Rosenhoff (1804-1869) [W](https://da.wikipedia.org/wiki/Claudius_Rosenhoff)
+* Knud Valløe 1833-1877) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Knud_Valløe)
+* Fr. Høedt (1820-1885) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Teater_og_film/Sceneinstruktør/Frederik_Høedt)
+* Iver Iversen (1862-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Iver_Iversen)
+* Vilh. Birkedal (1809-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Vilhelm_Birkedal)
+* Henrik Jørgen Greensteen (1833-1895) [W](https://da.wikipedia.org/wiki/Henrik_Greensteen) !
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
