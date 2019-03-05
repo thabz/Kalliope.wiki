@@ -1,9 +1,4 @@
 ## Kan tilføjes
-* Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
-* Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
-* Einar Christiansen (1861-1939)
-* Thorkild Gravlund (1879-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/gthorkildgravlund.htm)
-* Louis Levy (1875-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/llouislevy.htm)
 * Johs. Buchholtz (1882-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/bjohannesbuchholtz.htm)
 * Bodil Bech (1889-1942) [DFL](http://danskforfatterleksikon.dk/1850bib/bbodilbech.htm)
 * G.V. Blom (1853-1942) ?? (Måske forvekslet med den anden G.V. Blom (1826-1850))
@@ -49,6 +44,11 @@
 * Hans Kaarsberg (1854-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/khanskaarsberg.htm)
 * Inga Nalbandiàn (1879-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/ninganalbandian.htm) Har tekster.
 * Rolf Harboe (1860-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/hrolfharboe.htm)
+* Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
+* Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
+* Einar Christiansen (1861-1939)
+* Thorkild Gravlund (1879-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/gthorkildgravlund.htm)
+* Louis Levy (1875-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/llouislevy.htm) (har tekster)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
