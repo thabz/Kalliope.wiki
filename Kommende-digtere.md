@@ -1,11 +1,4 @@
 ## Kan tilføjes
-* Erik Waage (1869-1899)
-* Edvard Søderberg (1869-1906) [DsD](http://denstoredanske.dk/Kunst_og_kultur/Litteratur/Dansk_litteratur/1900-14/Edvard_Søderberg)
-* Thomas Schmidt (1847-1909)
-* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) [DFL](http://danskforfatterleksikon.dk/1850bib/smarinusschneider.htm) !
-* Edvard Blaumüller (1851-1911) [W](https://da.wikipedia.org/wiki/Edvard_Blaumüller)
-* Carl Hjernø (1871-1913) [W](https://da.wikipedia.org/wiki/Carl_Hjernø)
-* Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
 * Iben Nielsen (1878-1922) [DFL](http://danskforfatterleksikon.dk/1850/NIbenNielsenf1878.htm)
 * Aage Hoffmeyer (1867-1924) [DFL](http://danskforfatterleksikon.dk/1850/haagehoffmeyer.htm)
 * Einar Bang (1885-1925) [DFL](http://danskforfatterleksikon.dk/1850bib/beinarbang.htm)
@@ -50,6 +43,13 @@
 * Iver Iversen (1862-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Iver_Iversen)
 * Vilh. Birkedal (1809-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Vilhelm_Birkedal)
 * Henrik Jørgen Greensteen (1833-1895) [W](https://da.wikipedia.org/wiki/Henrik_Greensteen) !
+* Erik Waage (1869-1899)
+* Edvard Søderberg (1869-1906) [DsD](http://denstoredanske.dk/Kunst_og_kultur/Litteratur/Dansk_litteratur/1900-14/Edvard_Søderberg)
+* Thomas Schmidt (1847-1909)
+* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) [DFL](http://danskforfatterleksikon.dk/1850bib/smarinusschneider.htm) !
+* Edvard Blaumüller (1851-1911) [W](https://da.wikipedia.org/wiki/Edvard_Blaumüller)
+* Carl Hjernø (1871-1913) [W](https://da.wikipedia.org/wiki/Carl_Hjernø)
+* Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
