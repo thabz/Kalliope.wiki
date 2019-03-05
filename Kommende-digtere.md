@@ -1,6 +1,6 @@
 ## Kan tilføjes nu
 * Henrik Harder (1642-1683)
-* Peder Nielsen Kjøge (død 1695)
+* Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
 * Th. V. Oldenburg (1805-1842) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Theodor_Oldenburg)
 * G. V. Blom (1826-1850) [DFL](http://danskforfatterleksikon.dk/1850/bgvblom.htm)
 * H. A. Timm (1800-1866) [DFL](http://danskforfatterleksikon.dk/1850bib/thatimm.htm)
