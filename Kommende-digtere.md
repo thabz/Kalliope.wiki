@@ -3,7 +3,7 @@
 * Peder Nielsen Kjøge (død 1695)
 * Th. V. Oldenburg (1805-1842) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Theodor_Oldenburg)
 * G. V. Blom (1826-1850) [DFL](http://danskforfatterleksikon.dk/1850/bgvblom.htm)
-* H. A. Timm (1800-1866)
+* H. A. Timm (1800-1866) [DFL](http://danskforfatterleksikon.dk/1850bib/thatimm.htm)
 * Claudius Rosenhoff (1804-1869) [W](https://da.wikipedia.org/wiki/Claudius_Rosenhoff)
 * Knud Valløe 1833-1877) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Knud_Valløe)
 * Fr. Høedt (1820-1885) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Teater_og_film/Sceneinstruktør/Frederik_Høedt)
