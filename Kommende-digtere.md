@@ -34,7 +34,6 @@
 * Johs. Buchholtz (1882-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/bjohannesbuchholtz.htm)
 * Bodil Bech (1889-1942) [DFL](http://danskforfatterleksikon.dk/1850bib/bbodilbech.htm)
 * G.V. Blom (1853-1942) ?? (Måske forvekslet med den anden G.V. Blom (1826-1850))
-* Chr. Rimestad (1878-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/rchrrimestad.htm) (Vi har tekster)
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 * Hans Henriksen (1861-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/HHansHenriksen.htm)
 * Peter Alsted (1864-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/apeteralsted.htm)
@@ -45,8 +44,11 @@
 * Knud Lyhne (1891-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/LKnudLyhne.htm)
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
 * Aage Hermann (1888-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/haagehermann.htm)
-* Kai Hoffmann (1874-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/hkaihoffmann.htm)
 * Hans P. Lunde (1857-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/lhansplunde.htm)
+
+## Klar til tilføjelse
+* Kai Hoffmann (1874-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/hkaihoffmann.htm)
+* Chr. Rimestad (1878-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/rchrrimestad.htm) (Vi har tekster)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
