@@ -1,4 +1,17 @@
-## Kan tilføjes
+## Klar til udgivelse
+* Louis Levy (1875-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/llouislevy.htm) (har tekster)
+* Inga Nalbandiàn (1879-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/ninganalbandian.htm) Har tekster.
+* Einar Christiansen (1861-1939)
+
+## Metadata tilføjet
+* Henrik Jørgen Greensteen (1833-1895) [W](https://da.wikipedia.org/wiki/Henrik_Greensteen) !
+* Hans P. Lunde (1857-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/lhansplunde.htm)
+* Thorkil Barfod (1859-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/bthorkilbarfod.htm)
+* P.C.V. Hansen (1869-1927) [DFL](http://danskforfatterleksikon.dk/1850bib/HPCVHansen.htm) (har oversat Heine)
+* Erik Waage (1869-1899)
+* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) [DFL](http://danskforfatterleksikon.dk/1850bib/smarinusschneider.htm) !
+
+## Mangler metadata
 
 * Henrik Harder (1642-1683) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Digter/Henrik_Harder)
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
@@ -36,19 +49,6 @@
 * Knud Lyhne (1891-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/LKnudLyhne.htm)
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
 * Aage Hermann (1888-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/haagehermann.htm)
-
-## Metadata tilføjet
-* Henrik Jørgen Greensteen (1833-1895) [W](https://da.wikipedia.org/wiki/Henrik_Greensteen) !
-* Hans P. Lunde (1857-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/lhansplunde.htm)
-* Thorkil Barfod (1859-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/bthorkilbarfod.htm)
-* P.C.V. Hansen (1869-1927) [DFL](http://danskforfatterleksikon.dk/1850bib/HPCVHansen.htm) (har oversat Heine)
-* Erik Waage (1869-1899)
-* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) [DFL](http://danskforfatterleksikon.dk/1850bib/smarinusschneider.htm) !
-
-## Klar til udgivelse
-* Louis Levy (1875-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/llouislevy.htm) (har tekster)
-* Inga Nalbandiàn (1879-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/ninganalbandian.htm) Har tekster.
-* Einar Christiansen (1861-1939)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
