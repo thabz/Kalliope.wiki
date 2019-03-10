@@ -46,8 +46,6 @@
 * Hans P. Lunde (1857-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/lhansplunde.htm)
 
 ## Klar til tilføjelse
-* Kai Hoffmann (1874-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/hkaihoffmann.htm)
-* Chr. Rimestad (1878-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/rchrrimestad.htm) (Vi har tekster)
 * Louis Levy (1875-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/llouislevy.htm) (har tekster)
 
 ## Kan ikke tilføjes endnu
