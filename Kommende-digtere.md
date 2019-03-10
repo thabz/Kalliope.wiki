@@ -30,7 +30,6 @@
 * Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
 * Einar Christiansen (1861-1939)
 * Thorkild Gravlund (1879-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/gthorkildgravlund.htm)
-* Louis Levy (1875-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/llouislevy.htm) (har tekster)
 * Johs. Buchholtz (1882-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/bjohannesbuchholtz.htm)
 * Bodil Bech (1889-1942) [DFL](http://danskforfatterleksikon.dk/1850bib/bbodilbech.htm)
 * G.V. Blom (1853-1942) ?? (Måske forvekslet med den anden G.V. Blom (1826-1850))
@@ -50,6 +49,7 @@
 ## Klar til tilføjelse
 * Kai Hoffmann (1874-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/hkaihoffmann.htm)
 * Chr. Rimestad (1878-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/rchrrimestad.htm) (Vi har tekster)
+* Louis Levy (1875-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/llouislevy.htm) (har tekster)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
