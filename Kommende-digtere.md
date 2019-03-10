@@ -36,7 +36,6 @@
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 * Hans Henriksen (1861-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/HHansHenriksen.htm)
 * Peter Alsted (1864-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/apeteralsted.htm)
-* Morten Nielsen (1922-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/nmortennielsen.htm)
 * Thorkil Barfod (1859-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/bthorkilbarfod.htm)
 * C. M. Normann-Hansen (1861-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/ncmnormanhansen.htm)
 * Axel Juel (1883-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/jaxeljuel.htm)
