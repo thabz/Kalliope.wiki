@@ -106,3 +106,6 @@
 * 2062 Else Nørvig (1922-1992)
 * 2063 Dan Turèll (1946-1993)
 * 2066 Poul Borum (1934-1996)
+* 2074 Lise Sørensen (1926-2004)
+* 2077 Erik Knudsen (1922-2007)
+* 2079 Grethe Risbjerg Thomsen (1925-2009)
