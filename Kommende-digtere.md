@@ -6,6 +6,7 @@
 * Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) [DFL](http://danskforfatterleksikon.dk/1850bib/smarinusschneider.htm) !
 
 ## Metadata tilføjet
+* Claudius Rosenhoff (1804-1869) [W](https://da.wikipedia.org/wiki/Claudius_Rosenhoff)
 * Fr. Høedt (1820-1885) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Teater_og_film/Sceneinstruktør/Frederik_Høedt) Har tekster.
 * Henrik Jørgen Greensteen (1833-1895) [W](https://da.wikipedia.org/wiki/Henrik_Greensteen) !
 * Hans P. Lunde (1857-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/lhansplunde.htm)
@@ -24,7 +25,6 @@
 * Th. V. Oldenburg (1805-1842) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Theodor_Oldenburg)
 * G. V. Blom (1826-1850) [DFL](http://danskforfatterleksikon.dk/1850/bgvblom.htm)
 * H. A. Timm (1800-1866) [DFL](http://danskforfatterleksikon.dk/1850bib/thatimm.htm)
-* Claudius Rosenhoff (1804-1869) [W](https://da.wikipedia.org/wiki/Claudius_Rosenhoff)
 * Knud Valløe 1833-1877) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Knud_Valløe)
 * Iver Iversen (1862-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Iver_Iversen)
 * Vilh. Birkedal (1809-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Vilhelm_Birkedal)
