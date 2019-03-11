@@ -3,6 +3,7 @@
 * Inga Nalbandiàn (1879-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/ninganalbandian.htm) Har tekster.
 * Einar Christiansen (1861-1939)
 * Einar Bang (1885-1925) [DFL](http://danskforfatterleksikon.dk/1850bib/beinarbang.htm)
+* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) [DFL]
 
 ## Metadata tilføjet
 * Fr. Høedt (1820-1885) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Teater_og_film/Sceneinstruktør/Frederik_Høedt) Har tekster.
@@ -14,7 +15,7 @@
 * P.C.V. Hansen (1869-1927) [DFL](http://danskforfatterleksikon.dk/1850bib/HPCVHansen.htm) (har oversat Heine)
 * Erik Waage (1869-1899)
 * Axel Juel (1883-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/jaxeljuel.htm)
-* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) [DFL](http://danskforfatterleksikon.dk/1850bib/smarinusschneider.htm) !
+(http://danskforfatterleksikon.dk/1850bib/smarinusschneider.htm) !
 * Johs. Buchholtz (1882-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/bjohannesbuchholtz.htm)
 
 ## Mangler metadata
