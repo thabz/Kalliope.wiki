@@ -12,6 +12,7 @@
 * Axel Juel (1883-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/jaxeljuel.htm)
 * Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) [DFL](http://danskforfatterleksikon.dk/1850bib/smarinusschneider.htm) !
 * Peter Alsted (1864-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/apeteralsted.htm) (Findes ikke i DbL)
+* Johs. Buchholtz (1882-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/bjohannesbuchholtz.htm)
 
 ## Mangler metadata
 
@@ -39,7 +40,6 @@
 * Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
 * Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
 * Thorkild Gravlund (1879-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/gthorkildgravlund.htm)
-* Johs. Buchholtz (1882-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/bjohannesbuchholtz.htm)
 * Bodil Bech (1889-1942) [DFL](http://danskforfatterleksikon.dk/1850bib/bbodilbech.htm)
 * G.V. Blom (1853-1942) ?? (Måske forvekslet med den anden G.V. Blom (1826-1850))
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
