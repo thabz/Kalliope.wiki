@@ -2,6 +2,7 @@
 * Louis Levy (1875-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/llouislevy.htm) (har tekster)
 * Inga Nalbandiàn (1879-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/ninganalbandian.htm) Har tekster.
 * Einar Christiansen (1861-1939)
+* Einar Bang (1885-1925) [DFL](http://danskforfatterleksikon.dk/1850bib/beinarbang.htm)
 
 ## Metadata tilføjet
 * Fr. Høedt (1820-1885) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Teater_og_film/Sceneinstruktør/Frederik_Høedt) Har tekster.
@@ -33,7 +34,6 @@
 * Carl Hjernø (1871-1913) [W](https://da.wikipedia.org/wiki/Carl_Hjernø)
 * Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
 * Iben Nielsen (1878-1922) [DFL](http://danskforfatterleksikon.dk/1850/NIbenNielsenf1878.htm)
-* Einar Bang (1885-1925) [DFL](http://danskforfatterleksikon.dk/1850bib/beinarbang.htm)
 * Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
 * Hans Kaarsberg (1854-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/khanskaarsberg.htm)
 * Rolf Harboe (1860-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/hrolfharboe.htm)
