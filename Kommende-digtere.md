@@ -19,6 +19,7 @@
 * Erik Waage (1869-1899)
 * Axel Juel (1883-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/jaxeljuel.htm)
 * Johs. Buchholtz (1882-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/bjohannesbuchholtz.htm)
+* Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
 
 ## Mangler metadata
 
@@ -36,7 +37,6 @@
 * Carl Hjernø (1871-1913) [W](https://da.wikipedia.org/wiki/Carl_Hjernø)
 * Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
 * Iben Nielsen (1878-1922) [DFL](http://danskforfatterleksikon.dk/1850/NIbenNielsenf1878.htm)
-* Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
 * Hans Kaarsberg (1854-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/khanskaarsberg.htm)
 * Rolf Harboe (1860-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/hrolfharboe.htm)
 * Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
