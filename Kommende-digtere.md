@@ -1,12 +1,6 @@
 ## Klar til udgivelse
 * Louis Levy (1875-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/llouislevy.htm) (har tekster)
-* Inga Nalbandiàn (1879-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/ninganalbandian.htm) Har tekster.
 * Einar Christiansen (1861-1939)
-* Henrik Jørgen Greensteen (1833-1895) [W](https://da.wikipedia.org/wiki/Henrik_Greensteen) !
-* Einar Bang (1885-1925) [DFL](http://danskforfatterleksikon.dk/1850bib/beinarbang.htm)
-* Marinus Schneider (1884-1910) [G](https://www.gravsted.dk/person.php?navn=marinusschneider) [S](http://runeberg.org/salmonsen/2/26/0973.html) [DFL](http://danskforfatterleksikon.dk/1850bib/smarinusschneider.htm) !
-(Christiansen og Greensteen skal udgives sammen, da C. har besørget udgivelsen af G.s _Udvalgte Digte_.)
-
 
 ## Metadata tilføjet
 * Claudius Rosenhoff (1804-1869) [W](https://da.wikipedia.org/wiki/Claudius_Rosenhoff)
