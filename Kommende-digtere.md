@@ -12,6 +12,7 @@
 * Claudius Rosenhoff (1804-1869) [W](https://da.wikipedia.org/wiki/Claudius_Rosenhoff)
 * Fr. Høedt (1820-1885) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Teater_og_film/Sceneinstruktør/Frederik_Høedt) Har tekster.
 * Thomas Schmidt (1847-1909)
+* Hans Kaarsberg (1854-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/khanskaarsberg.htm)
 * Hans P. Lunde (1857-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/lhansplunde.htm)
 * Thorkil Barfod (1859-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/bthorkilbarfod.htm)
 * Rolf Harboe (1860-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/hrolfharboe.htm)
@@ -21,6 +22,7 @@
 * Erik Waage (1869-1899)
 * Axel Juel (1883-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/jaxeljuel.htm)
 * Johs. Buchholtz (1882-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/bjohannesbuchholtz.htm)
+* Aage Hermann (1888-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/haagehermann.htm)
 * Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
 
 ## Mangler metadata
@@ -38,7 +40,6 @@
 * Carl Hjernø (1871-1913) [W](https://da.wikipedia.org/wiki/Carl_Hjernø)
 * Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
 * Iben Nielsen (1878-1922) [DFL](http://danskforfatterleksikon.dk/1850/NIbenNielsenf1878.htm)
-* Hans Kaarsberg (1854-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/khanskaarsberg.htm)
 * Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
 * Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
 * Thorkild Gravlund (1879-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/gthorkildgravlund.htm)
@@ -50,7 +51,6 @@
 * Otto J. Lund (1885-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/LOttoJLund.htm)
 * Knud Lyhne (1891-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/LKnudLyhne.htm)
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
-* Aage Hermann (1888-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/haagehermann.htm)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
