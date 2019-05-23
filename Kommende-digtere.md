@@ -17,7 +17,7 @@
 * Erik Waage (1869-1899)
 * Johs. Buchholtz (1882-1940) [DFL](http://danskforfatterleksikon.dk/1850bib/bjohannesbuchholtz.htm)
 * Aage Hermann (1888-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/haagehermann.htm)
-* Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
+* Bodil Bech (1889-1942) [DFL](http://danskforfatterleksikon.dk/1850bib/bbodilbech.htm)* Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
 
 ## Mangler metadata
 
@@ -36,7 +36,6 @@
 * Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
 * Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
 * Thorkild Gravlund (1879-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/gthorkildgravlund.htm)
-* Bodil Bech (1889-1942) [DFL](http://danskforfatterleksikon.dk/1850bib/bbodilbech.htm)
 * G.V. Blom (1853-1942) ?? (Måske forvekslet med den anden G.V. Blom (1826-1850))
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 * Hans Henriksen (1861-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/HHansHenriksen.htm)
