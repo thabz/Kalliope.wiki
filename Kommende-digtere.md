@@ -4,7 +4,7 @@
 * Axel Juel (1883-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/jaxeljuel.htm)
 
 ## Metadata tilføjet
-* Henrik Harder (1642-1683) [DsD]
+* Henrik Harder (1642-1683) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Digter/Henrik_Harder)
 * Claudius Rosenhoff (1804-1869) [W](https://da.wikipedia.org/wiki/Claudius_Rosenhoff)
 * Fr. Høedt (1820-1885) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Teater_og_film/Sceneinstruktør/Frederik_Høedt) Har tekster.
 * Knud Valløe 1833-1877) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Knud_Valløe)
@@ -27,7 +27,7 @@
 
 ## Mangler metadata
 
-(http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Digter/Henrik_Harder)
+
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
 * G. V. Blom (1826-1850) [DFL](http://danskforfatterleksikon.dk/1850/bgvblom.htm)
 * H. A. Timm (1800-1866) [DFL](http://danskforfatterleksikon.dk/1850bib/thatimm.htm)
