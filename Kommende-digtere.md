@@ -22,6 +22,7 @@
 * Otto J. Lund (1885-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/LOttoJLund.htm)
 * Aage Hermann (1888-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/haagehermann.htm)
 * Bodil Bech (1889-1942) [DFL](http://danskforfatterleksikon.dk/1850bib/bbodilbech.htm)
+* Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
 * Knud Lyhne (1891-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/LKnudLyhne.htm)
 * Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
 
@@ -37,7 +38,6 @@
 * Carl Hjernø (1871-1913) [W](https://da.wikipedia.org/wiki/Carl_Hjernø)
 * Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
 * Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
-* Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
 * G.V. Blom (1853-1942) ?? (Måske forvekslet med den anden G.V. Blom (1826-1850))
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 * Hans Henriksen (1861-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/HHansHenriksen.htm)
