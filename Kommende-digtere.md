@@ -9,6 +9,7 @@
 * Fr. Høedt (1820-1885) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Teater_og_film/Sceneinstruktør/Frederik_Høedt) Har tekster.
 * Knud Valløe 1833-1877) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Knud_Valløe)
 * Thomas Schmidt (1847-1909)
+* Erik Dall (pseudonym for Fr. Wandall) (1849-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/WFrWandall.htm)
 * Hans Kaarsberg (1854-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/khanskaarsberg.htm)
 * Hans P. Lunde (1857-1949) [DFL](http://danskforfatterleksikon.dk/1850bib/lhansplunde.htm)
 * Thorkil Barfod (1859-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/bthorkilbarfod.htm)
@@ -43,7 +44,6 @@
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
 
 ## Endnu ikke tilføjet
-* Erik Dall (pseudonym for Fr. Wandall) (1849-1917)
 * P. Ferd. Vadum (pseudonym for Peter Fristrup) (1854-1913)
 * Lars Jørgensen (1857-1945)
 * Anton Melbye (1861-1929)
