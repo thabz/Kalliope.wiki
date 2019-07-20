@@ -43,16 +43,26 @@
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
 
 ## Endnu ikke tilføjet
-* P. Ferd. Vadum (pseudonym for Peter Fristrup) (1854-1913)
 * Erik Dall (pseudonym for Fr. Wandall) (1849-1917)
+* P. Ferd. Vadum (pseudonym for Peter Fristrup) (1854-1913)
 * Lars Jørgensen (1857-1945)
 * Anton Melbye (1861-1929)
 * Henri Nathansen (1867-1944)
+* Vilhelm Grønbech (1873-1948)
+* Johannes Meier (1880-1902)
+* K.L. Kristensen (1886-1944)
+* Viggo Barfoed (»Ærbødigst«) (1895-1948)
+* Aage Strunk (1897-1949)
+* Erik Moltesen (1899-1926)
+* William Wagner (1900-1942)
+* Martin Jensen (1908-1945)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
 * 2021 Johannes Weltzer (1900-1951)
 * 2021 Ingeborg M. Sick (1858-1951)
+* 2021 Svend Hoffmeyer (1886-1951)
+* 2021 Ingeborg Maria Sick (1858-1951) (Ond Lykke 1921, Bølgeslag 1904)
 * 2022 Hans Ahlmann (1881-1952)
 * 2022 Aage Berntsen (1885-1952)
 * 2023 Emil Bønnelycke (1893-1953)
