@@ -7,6 +7,7 @@
 * Henrik Harder (1642-1683) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Digter/Henrik_Harder)
 * Claudius Rosenhoff (1804-1869) [W](https://da.wikipedia.org/wiki/Claudius_Rosenhoff)
 * Fr. Høedt (1820-1885) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Teater_og_film/Sceneinstruktør/Frederik_Høedt) Har tekster.
+* G. V. Blom (1826-1850) [DFL](http://danskforfatterleksikon.dk/1850/bgvblom.htm)
 * Knud Valløe (1833-1877) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Knud_Valløe)
 * Thomas Schmidt (1847-1909)
 * Erik Dall (pseudonym for Fr. Wandall) (1849-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/WFrWandall.htm)
@@ -34,7 +35,6 @@
 
 ## Mangler metadata
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
-* G. V. Blom (1826-1850) [DFL](http://danskforfatterleksikon.dk/1850/bgvblom.htm)
 * H. A. Timm (1800-1866) [DFL](http://danskforfatterleksikon.dk/1850bib/thatimm.htm)
 * Iver Iversen (1862-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Iver_Iversen)
 * Vilh. Birkedal (1809-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Vilhelm_Birkedal)
