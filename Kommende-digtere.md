@@ -32,6 +32,7 @@
 * Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
 * Knud Lyhne (1891-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/LKnudLyhne.htm)
 * Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
+* Martin Jensen (1908-1945)
 
 ## Mangler metadata
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
@@ -55,7 +56,6 @@
 * Aage Strunk (1897-1949)
 * Erik Moltesen (1899-1926)
 * William Wagner (1900-1942)
-* Martin Jensen (1908-1945)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
