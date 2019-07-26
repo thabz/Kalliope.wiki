@@ -45,12 +45,12 @@
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 * Hans Henriksen (1861-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/HHansHenriksen.htm)
 * C. M. Normann-Hansen (1861-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/ncmnormanhansen.htm)
+* K.L. Kristensen (1886-1944)
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
 
 ## Endnu ikke tilføjet
 * P. Ferd. Vadum (pseudonym for Peter Fristrup) (1854-1913)
 * Lars Jørgensen (1857-1945)
-* K.L. Kristensen (1886-1944)
 * Viggo Barfoed (»Ærbødigst«) (1895-1948)
 * Aage Strunk (1897-1949)
 * Erik Moltesen (1899-1926)
