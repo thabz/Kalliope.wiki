@@ -32,6 +32,7 @@
 * Per Barfoed (1890-1939) [DFL](http://danskforfatterleksikon.dk/1850bib/bperbarfoed.htm)
 * Knud Lyhne (1891-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/LKnudLyhne.htm)
 * Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
+* Erik Moltesen (1899-1926)
 * Martin Jensen (1908-1945)
 
 ## Mangler metadata
@@ -54,7 +55,6 @@
 * Lars Jørgensen (1857-1945)
 * Viggo Barfoed (»Ærbødigst«) (1895-1948)
 * Aage Strunk (1897-1949)
-* Erik Moltesen (1899-1926)
 * William Wagner (1900-1942)
 
 ## Kan ikke tilføjes endnu
