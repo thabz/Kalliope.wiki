@@ -44,10 +44,10 @@
 * Hans Henriksen (1861-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/HHansHenriksen.htm)
 * H. A. Timm (1800-1866) [DFL](http://danskforfatterleksikon.dk/1850bib/thatimm.htm)
 * Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
+* Iver Iversen (1862-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Iver_Iversen)
 
 ## Mangler metadata
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
-* Iver Iversen (1862-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Iver_Iversen)
 * Edvard Blaumüller (1851-1911) [W](https://da.wikipedia.org/wiki/Edvard_Blaumüller)
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 * C. M. Normann-Hansen (1861-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/ncmnormanhansen.htm)
