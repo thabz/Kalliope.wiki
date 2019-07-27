@@ -42,10 +42,10 @@
 * Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
 * Vilh. Birkedal (1809-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Vilhelm_Birkedal)
 * Hans Henriksen (1861-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/HHansHenriksen.htm)
+* H. A. Timm (1800-1866) [DFL](http://danskforfatterleksikon.dk/1850bib/thatimm.htm)
 
 ## Mangler metadata
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
-* H. A. Timm (1800-1866) [DFL](http://danskforfatterleksikon.dk/1850bib/thatimm.htm)
 * Iver Iversen (1862-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Iver_Iversen)
 * Edvard Blaumüller (1851-1911) [W](https://da.wikipedia.org/wiki/Edvard_Blaumüller)
 * Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
