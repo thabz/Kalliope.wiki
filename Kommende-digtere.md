@@ -37,6 +37,7 @@
 * P. Ferd. Vadum (pseudonym for Peter Fristrup) (1854-1913)
 * Lars Jørgensen (1857-1945)
 * Aage Strunk (1897-1949)
+* Viggo Barfoed (»Ærbødigst«) (1895-1948)
 
 ## Mangler metadata
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
@@ -55,7 +56,6 @@
 
 ## Endnu ikke tilføjet
 * William Wagner (1900-1942)
-* Viggo Barfoed (»Ærbødigst«) (1895-1948)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
