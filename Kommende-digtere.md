@@ -38,6 +38,8 @@
 * Lars Jørgensen (1857-1945)
 * Aage Strunk (1897-1949)
 * Viggo Barfoed (»Ærbødigst«) (1895-1948)
+* Carl Hjernø (1871-1913) [W](https://da.wikipedia.org/wiki/Carl_Hjernø)
+* Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
 
 ## Mangler metadata
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
@@ -45,8 +47,6 @@
 * Iver Iversen (1862-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Iver_Iversen)
 * Vilh. Birkedal (1809-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kirke_og_tro/Præst/Vilhelm_Birkedal)
 * Edvard Blaumüller (1851-1911) [W](https://da.wikipedia.org/wiki/Edvard_Blaumüller)
-* Carl Hjernø (1871-1913) [W](https://da.wikipedia.org/wiki/Carl_Hjernø)
-* Carl Bahnson (1845-1917) [DFL](http://danskforfatterleksikon.dk/1850bib/BCarlBahnson.htm)
 * Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 * Hans Henriksen (1861-1944) [DFL](http://danskforfatterleksikon.dk/1850bib/HHansHenriksen.htm)
