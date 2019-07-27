@@ -34,6 +34,9 @@
 * Holger Sandvad (1892-1929) [DFL](http://danskforfatterleksikon.dk/1850bib/SHolgerSandvad.htm)
 * Erik Moltesen (1899-1926)
 * Martin Jensen (1908-1945)
+* P. Ferd. Vadum (pseudonym for Peter Fristrup) (1854-1913)
+* Lars Jørgensen (1857-1945)
+* Aage Strunk (1897-1949)
 
 ## Mangler metadata
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
@@ -51,11 +54,8 @@
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
 
 ## Endnu ikke tilføjet
-* P. Ferd. Vadum (pseudonym for Peter Fristrup) (1854-1913)
-* Lars Jørgensen (1857-1945)
-* Viggo Barfoed (»Ærbødigst«) (1895-1948)
-* Aage Strunk (1897-1949)
 * William Wagner (1900-1942)
+* Viggo Barfoed (»Ærbødigst«) (1895-1948)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
