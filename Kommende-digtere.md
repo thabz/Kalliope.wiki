@@ -56,7 +56,7 @@
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
 
 ## Endnu ikke tilføjet
-* William Wagner (1900-1942)
+* William Waagner (1900-1942)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
