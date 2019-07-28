@@ -46,6 +46,7 @@
 * Edvard Egeberg (1855-1938) [DFL](http://danskforfatterleksikon.dk/1850bib/eedvardegeberg.htm)
 * Iver Iversen (1862-1892) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Forfatter/Iver_Iversen)
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
+* William Waagner (1900-1942)
 
 ## Mangler metadata
 
@@ -54,9 +55,6 @@
 * C. M. Normann-Hansen (1861-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/ncmnormanhansen.htm)
 * K.L. Kristensen (1886-1944)
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
-
-## Endnu ikke tilføjet
-* William Waagner (1900-1942)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
