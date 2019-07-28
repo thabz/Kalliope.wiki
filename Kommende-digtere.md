@@ -48,12 +48,12 @@
 * Peder Nielsen Kjøge (død 1695) [DsD](http://denstoredanske.dk/Dansk_Biografisk_Leksikon/Kunst_og_kultur/Litteratur/Salmedigter/Peder_Nielsen_Kjøge)
 * William Waagner (1900-1942)
 * Edvard Blaumüller (1851-1911) [W](https://da.wikipedia.org/wiki/Edvard_Blaumüller)
+* K.L. Kristensen (1886-1944)
 
 ## Mangler metadata
 
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 * C. M. Normann-Hansen (1861-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/ncmnormanhansen.htm)
-* K.L. Kristensen (1886-1944)
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
 
 ## Kan ikke tilføjes endnu
