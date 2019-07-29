@@ -53,6 +53,10 @@
 * C. M. Normann-Hansen (1861-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/ncmnormanhansen.htm)
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 
+## Ikke tilføjet
+
+* Christen Andersen Lund (1763-1833) (Bio findes)
+
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
 * 2021 Johannes Weltzer (1900-1951)
