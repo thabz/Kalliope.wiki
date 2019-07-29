@@ -55,7 +55,7 @@
 
 ## Ikke tilføjet
 
-* C. A. Lund (1763-1833) (Christen Andersen Lund, bio findes) [FDL](http://danskforfatterleksikon.dk/1850/LCALund.htm)
+* C. A. Lund (1763-1833) (Christen Andersen Lund, bio findes) [DFL](http://danskforfatterleksikon.dk/1850/LCALund.htm)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
