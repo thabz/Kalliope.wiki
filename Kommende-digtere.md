@@ -55,7 +55,7 @@
 
 ## Ikke tilføjet
 
-* Christen Andersen Lund (1763-1833) (Bio findes)
+* C. A. Lund (1763-1833) (Christen Andersen Lund, bio findes)
 
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
