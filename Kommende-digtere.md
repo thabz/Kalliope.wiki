@@ -51,9 +51,6 @@
 * K.L. Kristensen (1886-1944)
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
 * C. M. Normann-Hansen (1861-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/ncmnormanhansen.htm)
-
-## Mangler metadata
-
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
 
 ## Kan ikke tilføjes endnu
