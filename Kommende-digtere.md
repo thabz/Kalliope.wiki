@@ -62,7 +62,7 @@
 * 2021 Johannes Weltzer (1900-1951)
 * 2021 Ingeborg M. Sick (1858-1951)
 * 2021 Svend Hoffmeyer (1886-1951)
-* 2021 Ingeborg Maria Sick (1858-1951) (Ond Lykke 1921, Bølgeslag 1904)
+* 2021 Ingeborg Maria Sick (1858-1951) (Ond Lykke 1921, [Bølgeslag 1904](https://rex.kb.dk/permalink/f/fic8lq/KGL01009261773))
 * 2022 Hans Ahlmann (1881-1952)
 * 2022 Aage Berntsen (1885-1952)
 * 2023 Emil Bønnelycke (1893-1953)
