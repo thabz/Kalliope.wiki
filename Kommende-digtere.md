@@ -52,15 +52,9 @@
 * Karen Hildebrandt (1899-1948) [DFL](http://danskforfatterleksikon.dk/1850bib/hkarenhildebrandt.htm)
 * C. M. Normann-Hansen (1861-1947) [DFL](http://danskforfatterleksikon.dk/1850bib/ncmnormanhansen.htm)
 * Henrik Pontoppidan (1857-1943) [DFL](http://danskforfatterleksikon.dk/1850bib/phenrikpontoppidan.htm)
-
-## Ikke tilføjet
-
-* C. A. Lund (1763-1833) (Christen Andersen Lund, bio findes) [DFL](http://danskforfatterleksikon.dk/1850/LCALund.htm)
-
 ## Kan ikke tilføjes endnu
 * 2020 Johannes V. Jensen (1873-1950)
 * 2021 Johannes Weltzer (1900-1951)
-* 2021 Ingeborg M. Sick (1858-1951)
 * 2021 Svend Hoffmeyer (1886-1951)
 * 2021 Ingeborg Maria Sick (1858-1951) (Ond Lykke 1921, [Bølgeslag 1904](https://rex.kb.dk/permalink/f/fic8lq/KGL01009261773))
 * 2022 Hans Ahlmann (1881-1952)
@@ -124,5 +118,6 @@
 * 2066 Poul Borum (1934-1996)
 * 2066 Piet Hein (1905-1996)
 * 2074 Lise Sørensen (1926-2004)
+* 2074 Ole Wivel (1921-2004)
 * 2077 Erik Knudsen (1922-2007)
 * 2079 Grethe Risbjerg Thomsen (1925-2009)
