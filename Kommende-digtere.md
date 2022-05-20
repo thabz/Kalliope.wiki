@@ -1,10 +1,10 @@
 ## Kan ikke tilføjes endnu
-* 2020 Johannes V. Jensen (1873-1950)
-* 2021 Johannes Weltzer (1900-1951)
-* 2021 Svend Hoffmeyer (1886-1951)
-* 2021 Ingeborg Maria Sick (1858-1951)
-* 2022 Hans Ahlmann (1881-1952)
-* 2022 Aage Berntsen (1885-1952)
+* ~~2020 Johannes V. Jensen (1873-1950)~~
+* ~~2021 Johannes Weltzer (1900-1951)~~
+* ~~2021 Svend Hoffmeyer (1886-1951)~~
+* ~~2021 Ingeborg Maria Sick (1858-1951)~~
+* ~~2022 Hans Ahlmann (1881-1952)~~
+* ~~2022 Aage Berntsen (1885-1952)~~
 * 2023 Emil Bønnelycke (1893-1953)
 * 2023 Anton Berntsen (1873-1953)
 * 2023 Mogens Lorentzen (1892-1953)
