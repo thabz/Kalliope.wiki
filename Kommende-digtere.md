@@ -38,6 +38,7 @@
 * 2042 Tove Meyer (1913-1972)
 * 2043 Hans Povlsen (1886-1973)
 * 2043 Olaf Gynt (1909-1973)
+* 2044 Christian Richardt Gandrup (1885-1974)
 * 2044 Tom Kristensen (1893-1974)
 * 2044 Knuth Becker (1891-1974)
 * 2045 Harald Landt Momberg (1896-1975)
